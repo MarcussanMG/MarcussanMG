@@ -7,7 +7,7 @@
 <h3 align="left">🕵️ About Me</h3>
 
 - 🛡️ Junior **Penetration Tester**, cybersecurity graduate from **HOWEST**, specialized in offensive security
-- 🏆 Certified:**OSCP/OSCP+** · **eWPTv2** · **eJPTv2** 
+- 🏆 Certified: **OSCP/OSCP+** · **eWPTv2** · **eJPTv2** 
 - 📈 Working on: **OSWP**
 - 🔬 Hands-on with offensive security projects, writeups and infrastructure security work
 - 🖧 Also into OS administration, networking and Python/Bash scripting for tooling and automation
